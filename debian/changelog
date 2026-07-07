@@ -1,0 +1,6 @@
+linux-android-xiaomi-whyred (0.0.0+git20220209180028.2e69f2a.droidian) trixie; urgency=medium
+
+  * Merge remote-tracking branch 'msm8998/lineage-18.1' into lineage-18.1
+
+ -- Michael Bestas <mkbestas@lineageos.org>  Wed, 09 Feb 2022 20:00:28 +0200
+
