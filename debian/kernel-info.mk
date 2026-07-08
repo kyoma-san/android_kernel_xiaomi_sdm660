@@ -11,7 +11,7 @@ VARIANT = android
 KERNEL_BASE_VERSION = 4.4.302
 
 # The kernel cmdline to use
-KERNEL_BOOTIMAGE_CMDLINE = androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 sched_enable_hmp=1 sched_enable_power_aware=1 service_locator.enable=1 swiotlb=1 androidboot.configfs=true androidboot.usbcontroller=a800000.dwc3 loop.max_part=7 usbcore.autosuspend=7 buildvariant=userdebug
+KERNEL_BOOTIMAGE_CMDLINE = androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 sched_enable_hmp=1 sched_enable_power_aware=1 service_locator.enable=1 swiotlb=1 androidboot.configfs=true androidboot.usbcontroller=a800000.dwc3 loop.max_part=7 usbcore.autosuspend=7 buildvariant=userdebug console=tty0 droidian.lvm.prefer psi=1
 
 # Slug for the device vendor. This is going to be used in the KERNELRELASE
 # and package names.
@@ -24,7 +24,7 @@ DEVICE_MODEL = whyred
 # DEVICE_PLATFORM = platform
 
 # Marketing-friendly full-name. This will be used inside package descriptions
-DEVICE_FULL_NAME = Xiaomi Whyred
+DEVICE_FULL_NAME = Xiaomi Redmi Note 5
 
 # Whether to use configuration fragments to augment the kernel configuration.
 # If unsure, keep this to 0.
@@ -56,7 +56,7 @@ KERNEL_IMAGE_WITH_DTB = 1
 
 # Whether to include a DTB Overlay. Use 0 (no) or 1.
 # GKI devices should set this to 0
-KERNEL_IMAGE_WITH_DTB_OVERLAY = 0
+KERNEL_IMAGE_WITH_DTB_OVERLAY = 1
 
 # Path to the DTB overlay.
 # If you leave this undefined, an attempt to find it automatically
@@ -67,7 +67,7 @@ KERNEL_IMAGE_WITH_DTB_OVERLAY = 0
 # Use 0 (no, default) or 1.
 # dtbo.img will always be shipped in the linux-bootimage- package.
 # GKI devices should set this to 0
-KERNEL_IMAGE_WITH_DTB_OVERLAY_IN_KERNEL = 0
+KERNEL_IMAGE_WITH_DTB_OVERLAY_IN_KERNEL = 1
 
 # Path to a specifc configuration file for mkdtboimg.
 # The default is to leave it undefined.
@@ -127,14 +127,7 @@ KERNEL_BOOTIMAGE_GENERATE_VENDOR_BOOT = 0
 
 # The cmdline for the vendor_boot image
 KERNEL_BOOTIMAGE_VENDOR_CMDLINE = 
-
-########################################################################
-# Android verified boot
-########################################################################
-
-# Whether to build a flashable vbmeta.img. Please note that currently
-# only empty vbmeta images (disabling verified boot) can be generated.
-# Use 0 (no) or 1 (default).
+######################################################################## # Android verified boot ######################################################################## # Whether to build a flashable vbmeta.img. Please note that currently # only empty vbmeta images (disabling verified boot) can be generated.  # Use 0 (no) or 1 (default).
 DEVICE_VBMETA_REQUIRED = 0
 
 # Samsung devices require a special flag. Enable the following if your
