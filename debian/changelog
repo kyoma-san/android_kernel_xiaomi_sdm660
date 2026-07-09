@@ -1,6 +1,6 @@
-linux-android-xiaomi-whyred (0.0.0+git20220209180028.2e69f2a.droidian+git20260707183918.0da8c1c.droidian) trixie; urgency=medium
+linux-android-xiaomi-whyred (0.0.0+git20220209180028.2e69f2a.droidian+git20260707183918.0da8c1c.droidian+git20260709063923.f4216f6.droidian) trixie; urgency=medium
 
-  * Add skeleton debian packaging
+  * whyred_defconfig: Fix ipa_rmnet issues
 
- -- kyoma-san <okarin@duck.com>  Wed, 08 Jul 2026 00:09:18 +0530
+ -- kyoma-san <okarin@duck.com>  Thu, 09 Jul 2026 12:09:23 +0530
 
