@@ -67,7 +67,7 @@ KERNEL_IMAGE_WITH_DTB_OVERLAY = 0
 # Use 0 (no, default) or 1.
 # dtbo.img will always be shipped in the linux-bootimage- package.
 # GKI devices should set this to 0
-KERNEL_IMAGE_WITH_DTB_OVERLAY_IN_KERNEL = 1
+KERNEL_IMAGE_WITH_DTB_OVERLAY_IN_KERNEL = 0
 
 # Path to a specifc configuration file for mkdtboimg.
 # The default is to leave it undefined.
@@ -91,10 +91,10 @@ KERNEL_BOOTIMAGE_SECONDIMAGE_OFFSET = 0x00000000
 KERNEL_BOOTIMAGE_TAGS_OFFSET = 0x00000100
 
 # Specify boot image security patch level if needed
-# KERNEL_BOOTIMAGE_PATCH_LEVEL = 2022-04-05
+KERNEL_BOOTIMAGE_PATCH_LEVEL = 2022-04-05
 
 # Specify boot image OS version if needed
-# KERNEL_BOOTIMAGE_OS_VERSION = 12.0.0
+KERNEL_BOOTIMAGE_OS_VERSION = 11.0.0
 
 # Required for header version 2, ignore otherwise
 # GKI devices should leave this offset empty
@@ -157,7 +157,7 @@ FLASH_IS_AONLY = 1
 # on older devices.
 #
 # Do not enable if you don't know what you're doing
-FLASH_IS_LEGACY_DEVICE = 0
+FLASH_IS_LEGACY_DEVICE = 1
 
 # On some exynos devices partition names are capitalized (boot is BOOT and so on)
 # This flag makes the kernel to get flashed to the correct partition on updates.
@@ -236,4 +236,4 @@ DEB_BUILD_FOR = arm64
 KERNEL_ARCH = arm64
 
 # Kernel target to build
-KERNEL_BUILD_TARGET = Image.gz
+KERNEL_BUILD_TARGET = Image.gz-dtb
