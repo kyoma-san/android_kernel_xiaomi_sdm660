@@ -1,6 +1,6 @@
-linux-android-xiaomi-whyred (0.0.0+git20220209180028.2e69f2a.droidian+git20260707183918.0da8c1c.droidian+git20260709063923.f4216f6.droidian+git20260709121618.49cb06e.droidian) trixie; urgency=medium
+linux-android-xiaomi-whyred (0.0.0+git20220209180028.2e69f2a.droidian+git20260707183918.0da8c1c.droidian+git20260709063923.f4216f6.droidian+git20260709121618.49cb06e.droidian+git20260709160655.1945d2d.droidian) trixie; urgency=medium
 
-  * kernel-info: Enable FLASH_IS_LEGACY_DEVICE and fix dtb generation
+  * Fix bootloop issue
 
- -- kyoma-san <okarin@duck.com>  Thu, 09 Jul 2026 17:46:18 +0530
+ -- kyoma-san <okarin@duck.com>  Thu, 09 Jul 2026 21:36:55 +0530
 
