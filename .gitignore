@@ -41,6 +41,8 @@ Module.symvers
 debian/linux-*
 debian/files
 debian/debhelper*
+out/
+
 #
 # Top-level generic files
 #
