@@ -38,7 +38,9 @@ modules.builtin
 Module.symvers
 *.dwo
 *.su
-
+debian/linux-*
+debian/files
+debian/debhelper*
 #
 # Top-level generic files
 #
