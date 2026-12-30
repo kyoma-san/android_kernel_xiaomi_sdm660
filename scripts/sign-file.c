@@ -25,6 +25,8 @@
 #include <openssl/evp.h>
 #include <openssl/pem.h>
 #include <openssl/err.h>
+
+#define OPENSSL_ENGINE_STUBS
 #include <openssl/engine.h>
 
 /*

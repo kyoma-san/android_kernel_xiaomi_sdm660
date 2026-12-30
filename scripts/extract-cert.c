@@ -21,6 +21,8 @@
 #include <openssl/bio.h>
 #include <openssl/pem.h>
 #include <openssl/err.h>
+
+#define OPENSSL_ENGINE_STUBS
 #include <openssl/engine.h>
 
 #define PKEY_ID_PKCS7 2
